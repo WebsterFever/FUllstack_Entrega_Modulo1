@@ -1,0 +1,187 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+/*
+==================================================
+INVESTIGACIÓN SOBRE HSL
+
+H (Hue): tono o color principal.
+S (Saturation): intensidad del color.
+L (Lightness): claridad u oscuridad.
+
+HSL es útil porque permite crear variaciones
+claras y oscuras fácilmente manteniendo el
+mismo color base.
+
+Ejemplo:
+hsl(330, 85%, 55%)
+hsl(330, 85%, 72%)
+hsl(330, 75%, 40%)
+==================================================
+*/
+
+:root {
+  --primario: hsl(330, 85%, 55%);
+  --primario-claro: hsl(330, 85%, 72%);
+  --primario-oscuro: hsl(330, 75%, 40%);
+  --acento: hsl(190, 90%, 45%);
+
+  --fondo: hsl(220, 20%, 96%);
+  --texto: hsl(220, 15%, 20%);
+  --gris: hsl(220, 10%, 50%);
+  --blanco: hsl(0, 0%, 100%);
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+/* NAV */
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 1.5rem;
+
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav__logo {
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.8rem;
+  color: var(--primario);
+}
+
+.nav__links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: var(--texto);
+}
+
+/* MAIN */
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+h2 {
+  font-family: "Fredoka", sans-serif;
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+/* GRID */
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+/* CARD */
+
+.swatch {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+
+  transition: 0.3s;
+}
+
+.swatch:hover {
+  transform: translateY(-4px);
+}
+
+.swatch__color {
+  height: 140px;
+  background: var(--primario);
+}
+
+.swatch__color--claro {
+  background: var(--primario-claro);
+}
+
+.swatch__color--oscuro {
+  background: var(--primario-oscuro);
+}
+
+.swatch__color--acento {
+  background: #72b6d3;
+}
+
+.swatch__info {
+  padding: 1.25rem;
+}
+
+.swatch__nombre {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.swatch__codigo {
+  color: var(--gris);
+}
+
+/* FOOTER */
+
+footer {
+  margin-top: 4rem;
+  padding: 2rem;
+
+  text-align: center;
+
+  border-top: 1px solid #ddd;
+  color: var(--gris);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  h2 {
+    font-size: 2.2rem;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+}
