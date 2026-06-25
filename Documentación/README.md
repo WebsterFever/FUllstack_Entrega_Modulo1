@@ -56,6 +56,17 @@ Documentación/
 - **Estado de la paleta en memoria** (`paletteState`): cada render conserva los colores bloqueados y solo regenera los que no lo están.
 - **Persistencia simple con `localStorage`**: las paletas guardadas son solo un array de códigos HEX; no se persiste el estado de bloqueo porque no aplica al reutilizar una paleta guardada.
 
+## Historial de commits (GitHub)
+
+| Commit | Fecha | Mensaje |
+|---|---|---|
+| [`c8dc8dc`](https://github.com/WebsterFever/ProyectoM1_WebsterFievre/commit/c8dc8dc) | 2026-06-22 19:20 | first commit |
+| [`8683463`](https://github.com/WebsterFever/ProyectoM1_WebsterFievre/commit/8683463) | 2026-06-22 21:35 | add new features |
+| [`1d0ad9c`](https://github.com/WebsterFever/ProyectoM1_WebsterFievre/commit/1d0ad9c) | 2026-06-22 21:52 | add readme |
+| [`ce00c21`](https://github.com/WebsterFever/ProyectoM1_WebsterFievre/commit/ce00c21) | 2026-06-24 22:38 | add new features |
+
+Ver historial completo: https://github.com/WebsterFever/ProyectoM1_WebsterFievre/commits/main
+
 ## Cómo ejecutar localmente
 
 No requiere instalación. Cualquiera de estas opciones funciona:
